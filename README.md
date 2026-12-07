@@ -1,4 +1,4 @@
-This English - Myanmar Translator is an open-source translation tool designed for easy sharing and use as a single-file HTML without requiring any API keys.
+English - Myanmar Translator is an open-source translation tool designed for easy sharing and use as a single-file HTML without requiring any API keys.
 
 ​Key Features
 ​Distribution & Architecture: Runs directly in a browser from a single html file(optionally packaged in a ZIP archive) with no backend server or paid API keys required.
